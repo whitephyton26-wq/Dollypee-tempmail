@@ -1,0 +1,2 @@
+# Dollypee-tempmail
+tempmail generator 
